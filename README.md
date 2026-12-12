@@ -253,9 +253,9 @@ RetailPulse
 # 🛠️ Installation
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/RetailPulse.git
+git clone https://github.com/gourav-0613/Advanced_Retail_Pulse.git
 
-cd RetailPulse
+cd  Advanced_Retail_Pulse
 
 pip install -r requirements.txt
 
